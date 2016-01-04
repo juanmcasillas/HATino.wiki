@@ -6,3 +6,5 @@ This project is aimed to create a head tracking system based on code released by
 OpenTRACK is an OpenSource project focused on head tracking for MSWindows, Linux and Apple OSX. Manages multiple tracking sources and support multiple outputs. See https://github.com/opentrack/opentrack for more details.
 
 HATino provides a full solution (hardware and software) for a head tracking system based on arduino, using bluetooth as comunication layer, in order to avoid "wires". HATino is implemented on an ARDUINO MICRO, with a custom PCB Board, using GY-521 IMU breakout board for gyro information, and HC-05 bluetooth breakout board for communications. The project includes both hardware (schematics, pcb HOW-TO info) and software (ARDUINO custom firmware and modifications, Bluetooth layer) in order to get a complete, OpenSource system. The software is based on FuraX49' code, and some of the examples on i2clib for arduino.
+
+![HATINO working](https://www.dropbox.com/s/rswlk9sdq1qa7j2/hatino_working.jpg?dl=0)
